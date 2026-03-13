@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="428.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.formdatabase.HelloController">
+   <children>
+      <Button alignment="CENTER" contentDisplay="CENTER" layoutX="252.0" layoutY="369.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="116.0" text="Submit" />
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="126.0" layoutY="17.0" prefHeight="81.0" prefWidth="352.0" text="Human Consent Project Form">
+         <font>
+            <Font name="Arial" size="26.0" />
+         </font>
+      </Label>
+      <TextField layoutX="38.0" layoutY="131.0" prefHeight="38.0" prefWidth="214.0" promptText="full name" />
+      <TextField layoutX="40.0" layoutY="202.0" prefHeight="38.0" prefWidth="214.0" promptText="Signature" />
+      <ComboBox fx:id="monthBox" layoutX="132.0" layoutY="307.0" prefHeight="25.0" prefWidth="80.0" promptText="Month" />
+      <ComboBox fx:id="dayBox" layoutX="270.0" layoutY="307.0" prefHeight="25.0" prefWidth="72.0" promptText="Day" />
+      <ComboBox fx:id="yearBox" layoutX="400.0" layoutY="305.0" prefHeight="25.0" prefWidth="90.0" promptText="Year" />
+      <Label layoutX="90.0" layoutY="85.0" text="Participant">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="435.0" layoutY="88.0" text="Guardian">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField layoutX="382.0" layoutY="131.0" prefHeight="38.0" prefWidth="192.0" promptText="full name" />
+      <TextField layoutX="383.0" layoutY="202.0" prefHeight="38.0" prefWidth="192.0" promptText="Signature" />
+   </children>
+</Pane>
